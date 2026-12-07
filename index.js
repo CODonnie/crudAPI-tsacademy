@@ -1,10 +1,10 @@
 import express from "express";
-import connectDb from "./config/ConnectDb.js";
+//import connectDb from "./config/ConnectDb.js";
 import productRoute from "./route/product.route.js"
 
 const app = express();
 const PORT = 3000;
-connectDb();
+//connectDb();
 
 app.use(express.json());
 
