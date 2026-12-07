@@ -1,15 +1,18 @@
 import express from "express";
+import connectDb from "./config/ConnectDb.js";
+import productRoute from "./route/product.route.js"
 
 const app = express();
 const PORT = 3000;
+connectDb();
 
-app.use = express.json();
+app.use(express.json());
 
 //Routes
-
+app.use("/api", productRoute);
 
 
 //Server
-app.listen(3000, () => {
-    console.log("server running on port 3000");
+app.listen(PORT, () => {
+    console.log(`server running on port ${PORT}`);
 })
